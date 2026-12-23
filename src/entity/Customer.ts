@@ -8,7 +8,7 @@ import { User } from "./User.js"
 export class Customer extends User {
 
     // customers payment method
-    @Column()
+    @Column("varchar")
     paymentMethod: string
 
     // customers ride history

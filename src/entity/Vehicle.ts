@@ -16,15 +16,15 @@ export class Vehicle {
     driver!: Driver;
 
     // vehicle model
-    @Column()
+    @Column("varchar")
     vehicleModel: string
 
     // vehicle license plate
-    @Column()
+    @Column("varchar")
     licensePlate: string
 
     // vehicle color
-    @Column()
+    @Column("varchar")
     color: string
 }
 

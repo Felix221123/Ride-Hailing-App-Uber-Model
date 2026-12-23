@@ -27,11 +27,11 @@ export class Payment {
     amount!: number
 
     // payment method
-    @Column()
+    @Column("varchar")
     paymentMethod!: string
 
     // refund status
-    @Column()
+    @Column("varchar")
     refundStatus!: string
 
     // payment date

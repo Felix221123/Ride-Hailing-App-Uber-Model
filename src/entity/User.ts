@@ -9,23 +9,23 @@ export abstract class User {
     id!: string
 
     // users first name
-    @Column()
+    @Column("varchar")
     firstName: string
 
     // users last name
-    @Column()
+    @Column("varchar")
     lastName: string
 
     // users email
-    @Column({ nullable: true })
+    @Column("varchar", { nullable: true })
     emailAddress: string
 
     // users password
-    @Column()
+    @Column("varchar")
     password: string
 
     // user role
-    @Column()
+    @Column("varchar")
     role: string
 
     // created account date
@@ -37,7 +37,7 @@ export abstract class User {
     updatedAt?: Date
 
     // users status
-    @Column()
+    @Column("varchar")
     status: string
 
     // sessionToken management
