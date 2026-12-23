@@ -12,11 +12,10 @@
     "iconv-lite": "./node_modules/iconv-lite/lib/index.js"
   },
   // Local dev: set CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE to a local Postgres URL.
-  // Before deploying, create a Hyperdrive config and put its id here.
   "hyperdrive": [
     {
       "binding": "HYPERDRIVE",
-      "id": "REPLACE_WITH_HYPERDRIVE_ID"
+      "id": "7cf0755aadd549d48fe3521c5610f7c5"
     }
   ],
   // config.ts validates these at start-up; the Worker reads the database from Hyperdrive instead.
