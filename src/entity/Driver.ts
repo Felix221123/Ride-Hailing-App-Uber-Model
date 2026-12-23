@@ -6,11 +6,11 @@ import { User } from "./User.js"
 export class Driver extends User {
 
     // drivers availability
-    @Column()
+    @Column("boolean")
     isAvailable: boolean;
 
     // drivers location 
-    @Column()
+    @Column("varchar")
     location: string;
 
     // drivers total earnings

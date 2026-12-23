@@ -22,13 +22,13 @@ export class Ride {
     @JoinColumn({ name: "driverId" })
     driver!: Driver;
 
-    @Column()
+    @Column("varchar")
     pickupLocation!: string;
 
-    @Column()
+    @Column("varchar")
     destination!: string;
 
-    @Column()
+    @Column("varchar")
     status!: string;
 
     @Column("float")
@@ -37,7 +37,7 @@ export class Ride {
     @Column("float")
     distance!: number;
 
-    @Column()
+    @Column("varchar")
     estimatedTime!: string;
 
     @CreateDateColumn()

@@ -1,0 +1,30 @@
+{
+  "name": "ride-hailing-proof",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  // Wrangler resolves the "browser" build of TypeORM by default, which has no Postgres driver.
+  "alias": {
+    "typeorm": "./node_modules/typeorm/index.js",
+    "app-root-path": "./src/shims/app-root-path.js",
+    // Express 4's body-parser pulls iconv-lite 0.4, which crashes on Workers; 0.6 does not.
+    "iconv-lite": "./node_modules/iconv-lite/lib/index.js"
+  },
+  // Local dev: set CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE to a local Postgres URL.
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "7cf0755aadd549d48fe3521c5610f7c5"
+    }
+  ],
+  // config.ts validates these at start-up; the Worker reads the database from Hyperdrive instead.
+  "vars": {
+    "PORT": "3000",
+    "DB_USER": "unused",
+    "DB_HOST": "unused",
+    "DB_PORT": "5432",
+    "DB_DATABASE": "unused",
+    "GOOGLE_MAPS_API_KEY": "unused-in-proof"
+  }
+}

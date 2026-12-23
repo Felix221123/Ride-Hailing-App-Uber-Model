@@ -5,7 +5,7 @@ import { Customer } from "../entity/Customer.js"
 import { Admin } from "../entity/Admin.js"
 import { Driver } from "../entity/Driver.js"
 import { User } from "../entity/User.js"
-import bcrypt from "bcrypt"
+import bcrypt from "bcryptjs"
 import { v4 as uuidv4 } from 'uuid';
 
 
